@@ -1,0 +1,43 @@
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 300px;
+  margin: auto;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #e60073;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  margin-top: 25px;
+  position: relative;
+  height: 100px;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  position: absolute;
+}
+
+button:nth-child(1) {
+  left: 30px;
+  background: #ff4d6d;
+  color: white;
+}
+
+button:nth-child(2) {
+  right: 30px;
+  background: #999;
+  color: white;
+}
